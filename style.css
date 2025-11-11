@@ -1,0 +1,129 @@
+/* ===========================
+   Base Styles
+   =========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* ===========================
+   Header & Navigation (Flexbox)
+   =========================== */
+.header {
+  background: #1e3a8a;
+  color: #fff;
+  padding: 1rem;
+  display: flex;               /* Flexbox for header layout */
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;             /* Responsive wrapping */
+}
+
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   Main Section
+   =========================== */
+.main-content {
+  padding: 2rem;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ===========================
+   Grid Section (CSS Grid)
+   =========================== */
+.grid-section {
+  display: grid;                /* Using CSS Grid */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===========================
+   Footer
+   =========================== */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #1e3a8a;
+  color: white;
+  margin-top: 2rem;
+}
+
+/* ===========================
+   Media Queries (Responsiveness)
+   =========================== */
+
+/* For tablets */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .intro p {
+    font-size: 0.95rem;
+  }
+}
+
+/* For mobile phones */
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  body {
+    font-size: 0.9rem;
+  }
+}
